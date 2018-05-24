@@ -16,10 +16,12 @@ Most of the time we use Github, Gitlab, Asana or Trello boards to manage issues.
 * **On Hold** – The issue will be worked on at a later time.
 * **Duplicate** – The issue is a duplicate of another issue.
 
-# Issue template
+# Issue templates
 
-Title: `[PAGE|SCREEN] : `
-Description: In order to accelerate issues spotting you should provide as many details as you can. Please follow the template provided in [`issue-templates`](https://github.com/Weinto/workflows/tree/master/issue-templates).
+Title: `[PAGE|SCREEN] : Short but precise object of the issue`
+
+Description:
+In order to accelerate issues spotting you should provide as many details as you can. Please follow the template provided in [`issue-templates`](https://github.com/Weinto/workflows/tree/master/issue-templates).
 
 
 
