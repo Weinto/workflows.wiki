@@ -19,7 +19,7 @@ Most of the time we use Github, Gitlab, Asana or Trello boards to manage issues.
 # Issue template
 
 Title: `[PAGE|SCREEN] : `
-Description: In order to accelerate issues spotting you should provide as many details as you can. Please follow the template provided in `issue-templates`.
+Description: In order to accelerate issues spotting you should provide as many details as you can. Please follow the template provided in [`issue-templates`](https://github.com/Weinto/workflows/tree/master/issue-templates).
 
 
 
