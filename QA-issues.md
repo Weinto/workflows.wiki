@@ -1,3 +1,6 @@
+Most of the time we use Github, Gitlab, Asana or Trello boards to manage issues.
+
+# Issues steps
 
 * **Backlog** – The issue has been created.
 * **In Progress** – The Fixer has acknowledged the issue, and has begun working on a fix.
@@ -12,3 +15,11 @@
 * **Closed** – The issue should no longer be worked on.
 * **On Hold** – The issue will be worked on at a later time.
 * **Duplicate** – The issue is a duplicate of another issue.
+
+# Issue template
+
+Title: `[PAGE|SCREEN] : `
+Description: In order to accelerate issues spotting you should provide as many details as you can. Please follow the template provided in `issue-templates`.
+
+
+
